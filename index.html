@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="description" content"
+  <meta charset="utf-8" />
+  <meta name="keywords"
+    content="webpage, html" />
+  <link href="styles.css" rel="stylesheet">
+  </head>
+<body>
+  <header>
+    <h1>My Portfolio Project</h1>
+  </header>
+  <h1 id="welcomeMessge"Welcome!</h1>
+  
+  <nav>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+        <li><a href="contacts">Contact</a></li>
+    </ul>
+  </nav>
+  <main>
+    <section> 
+      <h2>About</h2>
+      <p>Hey! I am LeBresha Sherrill, welcome to my showcase. 
+        I am an information technology student
+        in future graduating class 2027.</p>
+    </section>
+    
+    <section> 
+      <h3>Projects</h3>
+    <p>Projects Section</p>
+         <section id="projects">
+          <table>
+          <!-- Title of the table -->
+          <caption>Sample Projects</caption>
+        
+            <!-- Set background colors for columns -->
+            <colgroup>
+              <col style="background-color: #f0f8ff;"> <!-- First column -->
+              <col> <!-- Second column (no style) -->
+              <col style="background-color: #f0f8ff;"> <!-- Third column -->
+            </colgroup>
+
+            <!-- Table header -->
+            <thead>
+              <tr>
+                <th>Project Name</th>
+                <th>Description</th>
+                <th>Image</th>
+              </tr>
+            </thead>
+
+            <!-- Table body -->
+            <tbody>
+              <tr>
+                <td>Project 1</td>
+                <td>Project 1, shows functions and capabilities.</td>
+                <td><img src="placeholder1.png" alt="Project One placeholder" width="100"></td>
+              </tr>
+              <tr>
+                <td>Project 2</td>
+                <td>Project 2, shows functions and capabilities..</td>
+                <td><img src="placeholder2.png" alt="Project Two placeholder" width="100"></td>
+              </tr>
+              <tr>
+                <td>Project 3</td>
+                <td>Project 3, shows functions and capabilities..</td>
+                <td><img src="placeholder3.png" alt="Project Three placeholder" width="100"></td>
+              </tr>
+            </tbody>
+        
+            <!-- Table footer -->
+            <tfoot>
+              <tr>
+                <td colspan="3">End of Sample Projects</td>
+              </tr>
+            </tfoot>
+          </table>
+        </section>
+            </section>
+            
+    <section>
+       <section id="contact">
+        <h2>Contact</h2>
+         <p>Please use the form below to contact me</p>
+         
+        <form action="#" method="POST"> <!-- Replace '#' with your form submission endpoint -->
+            <div>
+                <label for="senderName">Name:</label>
+                <input type="text" id="senderName" name="senderName" required>
+            </div>
+            <div>
+                <label for="senderEmail">Email:</label>
+                <input type="email" id="senderEmail" name="senderEmail" required>
+            </div>
+            <div>
+                <label for="subject">Subject:</label>
+                <input type="text" id="subject" name="subject">
+            </div>
+            <div>
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="5"></textarea>
+            </div>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+
+  </main>
+<script>
+  // prompt the user for their name
+  let userName = prompt("Please enter your name: ");
+// DIsplay personalized welcome message
+  document.getElementByID("welcomeMessage").textContent =
+      "Welcome, " + userName + "!";                                                                                                                                                                                                          
+</script>
+    
+</body>
+</html>  
