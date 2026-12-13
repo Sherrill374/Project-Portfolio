@@ -37,15 +37,41 @@ document.getElementById("darkMode").addEventListener("change", function() {
 });
 
 // Display confirmation when the submit button is clicked
+
+// Dynamically create a paragraph for the About section
+var newParagraph = document.createElement("p");
+
+newParagraph.textContent =
+    "I am currently developing my JavaScript skills through interactive web projects.";
+
+document.getElementById("about").appendChild(newParagraph);
+
+// Modify two existing elements
+document.getElementById("projectHeading").textContent =
+    "My Projects";
+
+document.getElementById("welcomeMessage").style.textAlign =
+    "center";
+
+// Display a timed confirmation message
 document.getElementById("submitBtn").addEventListener("click", function(event) {
+
     event.preventDefault();
 
     var senderName = document.getElementById("senderName").value;
+    var formStatus = document.getElementById("formStatus");
 
     if (senderName === "") {
         alert("Please enter your name.");
     }
     else {
-        alert("Thank you, " + senderName + ", your message has been sent!");
+        formStatus.textContent = "Sending message...";
+
+        // Display confirmation after 3 seconds
+        setTimeout(function() {
+            formStatus.textContent =
+                "Thank you, " + senderName +
+                "! Message sent successfully!";
+        }, 3000);
     }
 });
