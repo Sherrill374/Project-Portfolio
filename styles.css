@@ -1,0 +1,108 @@
+/* General page styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    color: #333333;
+    margin: 20px;
+}
+
+/* Header and navigation */
+header {
+    background-color: #355070;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 10px;
+    text-align: center;
+}
+
+nav li {
+    display: inline-block;
+    margin: 10px;
+}
+
+a {
+    color: #355070;
+}
+
+/* Portfolio sections */
+section {
+    padding: 20px;
+    margin-bottom: 15px;
+    background-color: white;
+    border-radius: 5px;
+}
+
+/* Featured content */
+#universityResources {
+    background-color: #e3edf7;
+    padding: 15px;
+    margin-bottom: 10px;
+}
+
+#personalProjects {
+    background-color: #e6f2e6;
+    padding: 15px;
+}
+
+/* Project table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid gray;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: #355070;
+    color: white;
+}
+
+/* Contact form */
+form div {
+    margin-bottom: 15px;
+}
+
+form label {
+    display: block;
+}
+
+form input, textarea {
+    width: 90%;
+    padding: 8px;
+}
+
+button {
+    background-color: #355070;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+/* Dark mode styling */
+.darkMode {
+    background-color: #222222;
+    color: white;
+}
+
+.darkMode section {
+    background-color: #333333;
+}
+
+.darkMode #universityResources,
+.darkMode #personalProjects {
+    background-color: #444444;
+}
+
+.darkMode a {
+    color: lightblue;
+}
