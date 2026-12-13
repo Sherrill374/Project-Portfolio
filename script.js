@@ -1,11 +1,7 @@
-
-// Prompt the user for their name
-var userName = prompt("Please enter your name:");
-
-if (userName) {
-    document.getElementById("welcomeMessage").textContent =
-        "Welcome, " + userName + "!";
-}
+// Close the welcome modal
+document.getElementById("closeModal").addEventListener("click", function() {
+    document.getElementById("welcomeModal").style.display = "none";
+});
 
 // Determine the number of listed projects
 var projectCount =
@@ -31,12 +27,26 @@ for (var i = 0; i < skills.length; i++) {
     skillsList.innerHTML += "<li>" + skills[i] + "</li>";
 }
 
-// Activate and deactivate dark mode
-document.getElementById("darkMode").addEventListener("change", function() {
-    document.body.classList.toggle("darkMode");
-});
+// Retrieve the saved dark mode preference
+var darkMode = document.getElementById("darkMode");
 
-// Display confirmation when the submit button is clicked
+if (localStorage.getItem("darkMode") === "true") {
+    document.body.classList.add("darkMode");
+    darkMode.checked = true;
+}
+
+// Change and save the dark mode preference
+darkMode.addEventListener("change", function() {
+
+    if (darkMode.checked) {
+        document.body.classList.add("darkMode");
+        localStorage.setItem("darkMode", "true");
+    }
+    else {
+        document.body.classList.remove("darkMode");
+        localStorage.setItem("darkMode", "false");
+    }
+});
 
 // Dynamically create a paragraph for the About section
 var newParagraph = document.createElement("p");
