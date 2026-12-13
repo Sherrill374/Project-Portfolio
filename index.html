@@ -1,121 +1,152 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta name="description" content"
-  <meta charset="utf-8" />
-  <meta name="keywords"
-    content="webpage, html" />
-  <link href="styles.css" rel="stylesheet">
-  </head>
+    <!--
+    Author: LeBresha Sherrill
+    Date: 12/13/26
+    Purpose: Implement conditional logic, loops,
+    dark mode, and interactive form submission.
+    -->
+
+    <meta charset="utf-8" />
+    <meta name="description" content="Personal portfolio" />
+    <meta name="keywords" content="portfolio, HTML, JavaScript" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio Project</title>
+    <link href="styles.css" rel="stylesheet">
+</head>
+
 <body>
-  <header>
-    <h1>My Portfolio Project</h1>
-  </header>
-  <h1 id="welcomeMessge"Welcome!</h1>
-  
-  <nav>
-    <ul>
-      <li><a href="#about">About</a></li>
-      <li><a href="#projects">Projects</a></li>
-        <li><a href="contacts">Contact</a></li>
-    </ul>
-  </nav>
-  <main>
-    <section> 
-      <h2>About</h2>
-      <p>Hey! I am LeBresha Sherrill, welcome to my showcase. 
-        I am an information technology student
-        in future graduating class 2027.</p>
-    </section>
-    
-    <section> 
-      <h3>Projects</h3>
-    <p>Projects Section</p>
-         <section id="projects">
-          <table>
-          <!-- Title of the table -->
-          <caption>Sample Projects</caption>
-        
-            <!-- Set background colors for columns -->
-            <colgroup>
-              <col style="background-color: #f0f8ff;"> <!-- First column -->
-              <col> <!-- Second column (no style) -->
-              <col style="background-color: #f0f8ff;"> <!-- Third column -->
-            </colgroup>
+    <header>
+        <h1>My Portfolio Project</h1>
 
-            <!-- Table header -->
-            <thead>
-              <tr>
-                <th>Project Name</th>
-                <th>Description</th>
-                <th>Image</th>
-              </tr>
-            </thead>
+        <!-- Dark mode toggle -->
+        <label>
+            <input type="checkbox" id="darkMode">
+            Dark Mode
+        </label>
+    </header>
 
-            <!-- Table body -->
-            <tbody>
-              <tr>
-                <td>Project 1</td>
-                <td>Project 1, shows functions and capabilities.</td>
-                <td><img src="placeholder1.png" alt="Project One placeholder" width="100"></td>
-              </tr>
-              <tr>
-                <td>Project 2</td>
-                <td>Project 2, shows functions and capabilities..</td>
-                <td><img src="placeholder2.png" alt="Project Two placeholder" width="100"></td>
-              </tr>
-              <tr>
-                <td>Project 3</td>
-                <td>Project 3, shows functions and capabilities..</td>
-                <td><img src="placeholder3.png" alt="Project Three placeholder" width="100"></td>
-              </tr>
-            </tbody>
-        
-            <!-- Table footer -->
-            <tfoot>
-              <tr>
-                <td colspan="3">End of Sample Projects</td>
-              </tr>
-            </tfoot>
-          </table>
+    <h1 id="welcomeMessage">Welcome!</h1>
+
+    <nav>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="about">
+            <h2>About</h2>
+
+            <p>Hey! I am LeBresha Sherrill, welcome to my showcase.
+                I am an information technology student in the
+                graduating class of 2027.</p>
+
+            <h3>My Skills</h3>
+            <ul id="skillsList"></ul>
         </section>
-            </section>
-            
-    <section>
-       <section id="contact">
-        <h2>Contact</h2>
-         <p>Please use the form below to contact me</p>
-         
-        <form action="#" method="POST"> <!-- Replace '#' with your form submission endpoint -->
-            <div>
-                <label for="senderName">Name:</label>
-                <input type="text" id="senderName" name="senderName" required>
-            </div>
-            <div>
-                <label for="senderEmail">Email:</label>
-                <input type="email" id="senderEmail" name="senderEmail" required>
-            </div>
-            <div>
-                <label for="subject">Subject:</label>
-                <input type="text" id="subject" name="subject">
-            </div>
-            <div>
-                <label for="message">Message:</label>
-                <textarea id="message" name="message" rows="5"></textarea>
-            </div>
-            <button type="submit">Send Message</button>
-        </form>
-    </section>
 
+        <!-- Featured content section -->
+        <section id="featured">
+            <h2>Featured Content</h2>
 
-  </main>
-<script>
-  // prompt the user for their name
-  let userName = prompt("Please enter your name: ");
-// DIsplay personalized welcome message
-  document.getElementByID("welcomeMessage").textContent =
-      "Welcome, " + userName + "!";                                                                                                                                                                                                          
-</script>
-    
+            <div id="universityResources">
+                <h3>University Resources</h3>
+                <a href="https://www.ecpi.edu/">
+                    ECPI University
+                </a>
+            </div>
+
+            <div id="personalProjects">
+                <h3>Personal Projects</h3>
+
+                <a href="https://github.com/">
+                    <img src="placeholder1.png"
+                        alt="My GitHub Projects" width="100">
+                </a>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+
+            <table>
+                <caption>Sample Projects</caption>
+
+                <thead>
+                    <tr>
+                        <th>Project Name</th>
+                        <th>Description</th>
+                        <th>Image</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Automated Slideshow</td>
+                        <td>Displays images using timing functions.</td>
+                        <td><img src="placeholder1.png"
+                            alt="Slideshow" width="100"></td>
+                    </tr>
+
+                    <tr>
+                        <td>Bill Splitter</td>
+                        <td>Calculates tips and individual bills.</td>
+                        <td><img src="placeholder2.png"
+                            alt="Bill Splitter" width="100"></td>
+                    </tr>
+
+                    <tr>
+                        <td>Form Validation</td>
+                        <td>Validates user input using JavaScript.</td>
+                        <td><img src="placeholder3.png"
+                            alt="Form Validation" width="100"></td>
+                    </tr>
+                </tbody>
+
+                <tfoot>
+                    <tr>
+                        <td colspan="3">End of Sample Projects</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>Please use the form below to contact me.</p>
+
+            <form id="contactForm">
+                <div>
+                    <label for="senderName">Name:</label>
+                    <input type="text" id="senderName" required>
+                </div>
+
+                <div>
+                    <label for="senderEmail">Email:</label>
+                    <input type="email" id="senderEmail" required>
+                </div>
+
+                <div>
+                    <label for="subject">Subject:</label>
+                    <input type="text" id="subject">
+                </div>
+
+                <div>
+                    <label for="message">Message:</label>
+                    <textarea id="message" rows="5"></textarea>
+                </div>
+
+                <button type="submit" id="submitBtn">
+                    Send Message
+                </button>
+            </form>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
 </body>
-</html>  
+</html>
