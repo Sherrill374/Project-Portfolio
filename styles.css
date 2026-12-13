@@ -127,3 +127,18 @@ button {
     text-align: center;
     border-radius: 5px;
 }
+/* Dynamically created project cards */
+.projectCard {
+    border: 1px solid gray;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+.projectCard img {
+    margin-bottom: 10px;
+}
+
+.projectCard a {
+    display: inline-block;
+    margin-top: 10px;
+}
